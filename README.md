@@ -33,6 +33,27 @@ shipped merged code inside the LLM inference engine underneath.
 
 Open to **2027 new grad SDE and AI Engineer** roles in the US.
 
+## What I can do
+
+- **Ship a backend service end to end** — REST API and relational schema, versioned
+  migrations, auth with role-based access control, layered architecture, tests in CI.
+  <sub>→ `expense-approval`, `care-plan-rag`</sub>
+- **Keep a system correct under concurrency** — atomic admission control, idempotency
+  enforced by unique constraints, publisher confirms with compensation on failure,
+  bounded retries and a dead-letter queue.
+  <sub>→ `flashdeal`</sub>
+- **Build LLM features that can be measured, not just demoed** — hybrid retrieval,
+  a model-agnostic provider layer, and quantitative eval (retrieval recall + claim-level
+  faithfulness) wired into CI as a regression gate.
+  <sub>→ `care-plan-rag`</sub>
+- **Work inside a large codebase I didn't write** — read unfamiliar internals, fix
+  process-lifecycle and scheduler bugs, add profiling instrumentation, and land six PRs
+  in a production LLM serving framework.
+  <sub>→ `SGLang`</sub>
+- **Run it under production-ish conditions** — Docker Compose, AWS provisioned with
+  Terraform, Prometheus and Grafana, k6 load tests, and one service deployed live
+  behind HTTPS.
+
 ## Open source — SGLang
 
 [SGLang](https://github.com/sgl-project/sglang) is a high-performance LLM serving
