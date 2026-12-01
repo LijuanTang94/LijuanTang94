@@ -33,6 +33,8 @@ shipped merged code inside the LLM inference engine underneath.
 
 Open to **2027 new grad SDE and AI Engineer** roles in the US.
 
+**Portfolio → [lijuantang94.github.io](https://lijuantang94.github.io/)**: the measured numbers behind each project, and FlashDeal's deadlock as an interactive demo.
+
 ## What I can do
 
 - **Ship a backend service end to end** — REST API and relational schema, versioned
@@ -84,6 +86,7 @@ infrastructure that keeps the backend honest.
   (recall@3 = 1.00, NLI contradiction ≈ 0.01).
 
 <p align="center">
+  <a href="https://lijuantang94.github.io/">Portfolio</a> ·
   <a href="https://linkedin.com/in/lijuantang">LinkedIn</a> ·
   <a href="mailto:tang.lij@northeastern.edu">Email</a>
 </p>
