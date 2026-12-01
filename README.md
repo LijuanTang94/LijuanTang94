@@ -45,8 +45,8 @@ Open to **2027 new grad SDE and AI Engineer** roles in the US.
   bounded retries and a dead-letter queue.
   <sub>→ `flashdeal`</sub>
 - **Build LLM features that can be measured, not just demoed** — hybrid retrieval,
-  a model-agnostic provider layer, and quantitative eval (retrieval recall + claim-level
-  faithfulness) wired into CI as a regression gate.
+  a model-agnostic provider layer, and quantitative eval: a retrieval-recall regression gate
+  in CI, plus an offline claim-level faithfulness check.
   <sub>→ `care-plan-rag`</sub>
 - **Work inside a large codebase I didn't write** — read unfamiliar internals, fix
   process-lifecycle and scheduler bugs, add profiling instrumentation, and land six PRs
@@ -82,11 +82,11 @@ infrastructure that keeps the backend honest.
   Redis + Lua admission control ahead of the database, with Lua compensation when a
   RabbitMQ publish isn't acked.
 - **[care-plan-rag](https://github.com/LijuanTang94/care-plan-rag)** — Retrieval-grounded
-  clinical care plans: BM25 + kNN fused with RRF, and a two-layer eval gated in CI
-  (recall@3 = 1.00, NLI contradiction ≈ 0.01).
+  clinical care plans: BM25 + kNN fused with RRF, a retrieval regression gate in CI
+  (recall@3 ≥ 0.80), and an offline NLI faithfulness check (6 of ~720 claims contradicted).
 
 <p align="center">
   <a href="https://lijuantang94.github.io/">Portfolio</a> ·
   <a href="https://linkedin.com/in/lijuantang">LinkedIn</a> ·
-  <a href="mailto:tang.lij@northeastern.edu">Email</a>
+  <a href="mailto:lijuantang.swe@gmail.com">Email</a>
 </p>
